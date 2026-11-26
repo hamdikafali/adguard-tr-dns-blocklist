@@ -1,8 +1,10 @@
 # Türkiye Kapsamlı DNS Engel Listesi
 
-AdGuard Home için tek abonelik dosyası. Türkiye’deki bahis sitelerini, İddaa ve Milli Piyango Online bayilerini, at yarışı platformlarını, yetişkin içerik alan adlarını, sosyal ağları ve zararlı alan adlarını engeller. WhatsApp ve `wa.me` adresleri için izin kuralları içerir.
+AdGuard Home ve Pi-hole için DNS engelleme abonelikleri. Türkiye’deki bahis sitelerini, İddaa ve Milli Piyango Online bayilerini, at yarışı platformlarını, yetişkin içerik alan adlarını, sosyal ağları ve zararlı alan adlarını engeller. WhatsApp ve `wa.me` adresleri için alan adı istisnaları uygulanır.
 
-**Abonelik URL’si**
+## Abonelik adresleri
+
+### AdGuard Home
 
 ```text
 https://raw.githubusercontent.com/hamdikafali/adguard-tr-dns-blocklist/main/adguard-tr.txt
@@ -12,7 +14,17 @@ AdGuard Home’da **Filtreler → DNS engel listeleri → Engel listesi ekle →
 
 Başlıca bahis ve sosyal medya alan adları için `www`, `m`, `mobil`, `mobile`, `app`, `api`, `cdn` ve diğer yaygın alt alanlar ayrı kurallarla tanımlanır. Ana alan adı kuralı, diğer alt alan adlarını da kapsar.
 
-Liste, kaynaklarından günlük olarak yeniden üretilir. Kaynaklardan biri alınamadığında üretim durur ve son başarılı dosya yayınlanmaya devam eder. Yerelde üretmek için `python3 build_blocklist.py` çalıştırılabilir.
+### Pi-hole
+
+```text
+https://raw.githubusercontent.com/hamdikafali/adguard-tr-dns-blocklist/main/pihole-tr.txt
+```
+
+Pi-hole web panelinde **Lists** bölümüne bağlantıyı engelleme listesi olarak ekle. Ardından **Tools → Update Gravity** seçeneğini kullan veya sunucuda `pihole -g` çalıştır.
+
+Pi-hole dosyasındaki `||alanadi^` kuralları alan adını ve tüm alt alan adlarını kapsar. Tam eşleşen kurallar alan adı olarak yazılır. WhatsApp ve `wa.me` alan adları için istisna uygulanır. Özel joker desenler AdGuard Home biçimine özgüdür. Kaynaklarda yer alan somut alan adları Pi-hole listesinde de bulunur.
+
+Listeler, kaynaklarından günlük olarak yeniden üretilir. Kaynaklardan biri alınamadığında üretim durur ve son başarılı dosyalar yayınlanmaya devam eder. Yerelde önce `python3 build_blocklist.py`, ardından `python3 build_pihole_list.py` çalıştırılabilir.
 
 ## Kaynaklar
 

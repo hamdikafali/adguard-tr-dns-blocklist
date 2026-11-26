@@ -1,10 +1,11 @@
-name: Refresh AdGuard Home blocklist
+name: Refresh DNS blocklists
 
 on:
   push:
     branches: [main]
     paths:
       - build_blocklist.py
+      - build_pihole_list.py
       - .github/workflows/refresh.yml
   schedule:
     - cron: "37 3 * * *"
@@ -24,17 +25,19 @@ jobs:
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
 
-      - name: Build the subscription file
-        run: python3 build_blocklist.py
+      - name: Build the subscription files
+        run: |
+          python3 build_blocklist.py
+          python3 build_pihole_list.py
 
       - name: Publish the updated file
         run: |
-          git add adguard-tr.txt
+          git add -- adguard-tr.txt pihole-tr.txt
           if git diff --cached --quiet; then
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git commit -m "Refresh AdGuard Home blocklist"
+          git commit -m "Refresh DNS blocklists"
           git pull --rebase origin main
           git push origin HEAD:main
