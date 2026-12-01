@@ -122,6 +122,9 @@
 ||weixin.qq.com.cn^
 ||wx.qq.com^
 ||weixinbridge.com^
+# Explicit entries for the Weixin site and its DNS alias.
+weixin.qq.com
+minorshort.weixin.qq.com
 
 # QQ and Qzone
 ||im.qq.com^
