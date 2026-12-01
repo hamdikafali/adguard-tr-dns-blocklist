@@ -1,0 +1,246 @@
+# Global Social Networks and Random Video Chat
+# Pi-hole v6 subscription. Each rule includes subdomains.
+# Sources for network coverage:
+# https://datareportal.com/reports/digital-2027-global-overview-report
+# https://datareportal.com/reports/digital-2027-china
+# https://github.com/AdguardTeam/HostlistsRegistry
+# Selected primary sources for chat domains:
+# https://www.monkeyapp.net/about/
+# https://azarlive.com/
+# https://chatroulette.com/
+# https://emeraldchat.com/
+# Scope: product domains. General-purpose infrastructure is excluded.
+
+# Social networks and social messaging
+
+# Facebook and Messenger
+||facebook.com^
+||facebook.net^
+||facebookmail.com^
+||fb.com^
+||fb.me^
+||fb.gg^
+||fb.watch^
+||fbwat.ch^
+||facebooklive.com^
+||messenger.com^
+||m.me^
+
+# Instagram
+||instagram.com^
+||instagram.net^
+||cdninstagram.com^
+||instagr.am^
+||ig.me^
+
+# TikTok and Douyin
+||tiktok.com^
+||tiktokcdn.com^
+||tiktokcdn-us.com^
+||tiktokcdn-eu.com^
+||tiktokrow-cdn.com^
+||tiktokv.com^
+||tiktokv.eu^
+||douyin.com^
+||douyincdn.com^
+||douyinpic.com^
+||douyinstatic.com^
+||douyinvod.com^
+||amemv.com^
+||musical.ly^
+||muscdn.com^
+||ttlivecdn.com^
+
+# X
+||x.com^
+||twitter.com^
+||twimg.com^
+||t.co^
+||tweetdeck.com^
+||twitteroauth.com^
+
+# Snapchat
+||snapchat.com^
+||snapkit.co^
+||sc-cdn.net^
+||snap-dev.net^
+
+# Threads
+||threads.com^
+||threads.net^
+
+# Reddit
+||reddit.com^
+||redd.it^
+||redditmedia.com^
+||redditstatic.com^
+||redditmail.com^
+
+# Pinterest
+||pinterest.com^
+||pinterest.co.uk^
+||pinterest.ca^
+||pinterest.de^
+||pinterest.fr^
+||pinterest.jp^
+||pinterest.es^
+||pinterest.it^
+||pinterest.com.mx^
+||pinterest.com.au^
+||pinterest.com.br^
+||pinterest.com.tr^
+||pin.it^
+||pinimg.com^
+
+# LinkedIn
+||linkedin.com^
+||linkedin.cn^
+||lnkd.in^
+||licdn.com^
+||licdn.cn^
+
+# Discord
+||discord.com^
+||discord.gg^
+||dis.gd^
+||discord.media^
+||discordapp.com^
+||discordapp.net^
+||discordcdn.com^
+
+# Telegram
+||telegram.org^
+||telegram.me^
+||t.me^
+||tdesktop.com^
+||telegram-cdn.org^
+||telegra.ph^
+
+# WeChat and Weixin
+||wechat.com^
+||weixin.qq.com^
+||weixin.qq.com.cn^
+||wx.qq.com^
+||weixinbridge.com^
+
+# QQ and Qzone
+||im.qq.com^
+||qzone.qq.com^
+||qzone.com^
+
+# Weibo
+||weibo.com^
+||weibo.cn^
+||weibo.com.cn^
+||weibocdn.com^
+
+# Kuaishou and Kwai
+||kuaishou.com^
+||kwai.com^
+||kwai-pro.com^
+||kwai.net^
+||gifshow.com^
+
+# REDnote
+||xiaohongshu.com^
+||xhscdn.com^
+||xhslink.com^
+
+# Bilibili
+||bilibili.com^
+||bilibili.tv^
+||bilibili.cn^
+||bilibili.net^
+||bilivideo.com^
+||bilivideo.cn^
+||b23.tv^
+||hdslb.com^
+
+# VK and OK
+||vk.com^
+||vk.me^
+||vk.link^
+||vkuseraudio.com^
+||vkuserlive.net^
+||vkuservideo.com^
+||vkontakte.ru^
+||ok.ru^
+||okcdn.ru^
+
+# Bluesky
+||bsky.app^
+||bsky.social^
+
+# Tumblr and Mastodon
+||tumblr.com^
+||mastodon.social^
+||mastodon.online^
+||mstdn.social^
+
+# LINE and KakaoTalk
+||line.me^
+||lin.ee^
+||line-apps.com^
+||line-cdn.net^
+||line-scdn.net^
+||talk.kakao.com^
+
+# Other social platforms
+||bere.al^
+||bereal.com^
+||likee.com^
+||likee.video^
+||locket.camera^
+||clubhouse.com^
+||clubhouseapi.com^
+||9gag.com^
+||9cache.com^
+||zhihu.com^
+||zhimg.com^
+
+# Random video chat
+
+# Omegle, OmegleWeb and Omegle-branded alternatives
+||omegle.com^
+||omegleweb.com^
+||omegle.bz^
+
+# OmeTV and Chatroulette
+||ome.tv^
+||chatroulette.com^
+
+# Emerald Chat and Chatrandom
+||emeraldchat.com^
+||chatrandom.com^
+
+# Monkey, Azar and Chitchat
+||monkey.app^
+||azarlive.com^
+||chitchat.gg^
+
+# Monko and its video chat provider
+||monkeyapp.net^
+||ftf.live^
+
+# Shagle, CamSurf and Bazoocam
+||shagle.com^
+||shagle.cam^
+||camsurf.com^
+||bazoocam.org^
+
+# Joingy, Chatspin and Chatki
+||joingy.com^
+||joingy.tv^
+||joingy.cam^
+||chatspin.com^
+||chatki.com^
+
+# Camloo and Camigle
+||camloo.tv^
+||camigle.com^
+
+# Additional random video chat websites
+||uhmegle.com^
+||chathub.cam^
+||chatduo.com^
+||randomhey.com^
