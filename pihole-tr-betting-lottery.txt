@@ -1,0 +1,44 @@
+# Türkiye - sports betting, horse-racing and online lottery
+# Pi-hole v6 subscription. Rules in ||domain^ form include subdomains.
+# Sources checked 2026-12-01:
+# https://www.iddaa.com/yardim/detay/iddaa-nereden-oynanir-217
+# https://www.rekabet.gov.tr/Karar?kararId=7242f606-a14d-4c66-8583-ac2f19da5cad
+# https://www.unitedracing.com.tr/bayilerimiz
+# https://www.tjk.org/TR/YarisSever/News/Data/46719
+# https://www.mpi.gov.tr/bayilerimiz
+# https://www.millipiyangoonline.com/sikca-sorulan-sorular/oyunlar
+# https://www.tuttun.com/
+# Scope: dedicated platforms. The list also includes documented legacy addresses
+# and does not serve as a statement of current licensing for every domain.
+
+# Brand and digital sports-betting platforms
+||bilyoner.com^
+||birebin.com^
+||iddaa.com^
+||misli.com^
+||nesine.com^
+||oley.com^
+
+# Additional or previously documented sports-betting addresses
+||iddaa.com.tr^
+||oley.com.tr^
+||tuttun.com^
+||tuttur.com^
+
+# Horse-racing and documented e-betting addresses
+||4nala.com^
+||altiliganyan.com^
+||atyarisi.com^
+||bitalih.com^
+||ebayi.tjk.org^
+||ekuri.com^
+||hipodrom.com^
+||sonduzluk.com^
+
+# Lottery and dedicated prize-draw platforms
+||e-sans.com.tr^
+||millipiyangoonline.com^
+||piyangosepeti.com.tr^
+
+# Exact entry for the dedicated TJK e-betting host
+ebayi.tjk.org
